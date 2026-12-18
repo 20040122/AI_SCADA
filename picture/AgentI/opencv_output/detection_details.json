@@ -1,0 +1,6288 @@
+{
+  "schema_version": 2,
+  "input": "/Users/zhangchangming/Documents/Code/SCADA/picture/AgentI/data/output_clean.png",
+  "image_size": {
+    "width": 1920,
+    "height": 1080
+  },
+  "bbox_format": "x_y_width_height",
+  "ocr": {
+    "enabled": false,
+    "language": null
+  },
+  "text_filters": {
+    "exclude_control_interior": false,
+    "exclude_trailing_units": false,
+    "exclude_hash_names": false
+  },
+  "limitations": [
+    "设备为几何候选，未进行设备类别识别。",
+    "邻近归属为启发式推断，需要人工核验。",
+    "网格修复图用于检测，原图保持不变。",
+    "设备检测假设背景大致均匀，连接管线与复杂背景需要核验。"
+  ],
+  "counts": {
+    "controls": 141,
+    "texts": 148
+  },
+  "nodes": [
+    {
+      "id": "grid_1",
+      "layer": "grid",
+      "type": "coordinate_grid",
+      "bbox": [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "parent_id": null,
+      "vertical_lines": [],
+      "horizontal_lines": [],
+      "step_x": null,
+      "step_y": null,
+      "detected": false,
+      "children": [
+        "controls_1",
+        "controls_2",
+        "controls_3",
+        "controls_4",
+        "controls_5",
+        "controls_6",
+        "controls_7",
+        "controls_8",
+        "controls_9",
+        "controls_10",
+        "controls_11",
+        "controls_12",
+        "controls_13",
+        "controls_14",
+        "controls_15",
+        "controls_16",
+        "controls_17",
+        "controls_18",
+        "controls_19",
+        "controls_20",
+        "controls_21",
+        "controls_22",
+        "controls_23",
+        "controls_24",
+        "controls_25",
+        "controls_26",
+        "controls_27",
+        "controls_28",
+        "controls_29",
+        "controls_30",
+        "controls_31",
+        "controls_32",
+        "controls_33",
+        "controls_34",
+        "controls_35",
+        "controls_36",
+        "controls_37",
+        "controls_38",
+        "controls_39",
+        "controls_40",
+        "controls_41",
+        "controls_42",
+        "controls_43",
+        "controls_44",
+        "controls_45",
+        "controls_46",
+        "controls_47",
+        "controls_48",
+        "controls_49",
+        "controls_50",
+        "controls_51",
+        "controls_52",
+        "controls_53",
+        "controls_54",
+        "controls_55",
+        "controls_56",
+        "controls_57",
+        "controls_58",
+        "controls_59",
+        "controls_60",
+        "controls_61",
+        "controls_62",
+        "controls_63",
+        "controls_64",
+        "controls_65",
+        "controls_66",
+        "controls_67",
+        "controls_68",
+        "controls_69",
+        "controls_70",
+        "controls_71",
+        "controls_72",
+        "controls_73",
+        "controls_74",
+        "controls_75",
+        "controls_76",
+        "controls_77",
+        "controls_78",
+        "controls_79",
+        "controls_80",
+        "controls_81",
+        "controls_82",
+        "controls_83",
+        "controls_84",
+        "controls_85",
+        "controls_86",
+        "controls_87",
+        "controls_88",
+        "controls_89",
+        "controls_90",
+        "controls_91",
+        "controls_92",
+        "controls_93",
+        "controls_94",
+        "controls_95",
+        "controls_96",
+        "controls_97",
+        "controls_98",
+        "controls_99",
+        "controls_100",
+        "controls_101",
+        "controls_102",
+        "controls_103",
+        "controls_104",
+        "controls_105",
+        "controls_106",
+        "controls_107",
+        "controls_108",
+        "controls_109",
+        "controls_110",
+        "controls_111",
+        "controls_112",
+        "controls_113",
+        "controls_114",
+        "controls_115",
+        "controls_116",
+        "controls_117",
+        "controls_118",
+        "controls_119",
+        "controls_120",
+        "controls_121",
+        "controls_122",
+        "controls_123",
+        "controls_124",
+        "controls_125",
+        "controls_126",
+        "controls_127",
+        "controls_128",
+        "controls_129",
+        "controls_130",
+        "controls_131",
+        "controls_132",
+        "controls_133",
+        "controls_134",
+        "controls_135",
+        "controls_136",
+        "controls_137",
+        "controls_138",
+        "controls_139",
+        "controls_140",
+        "controls_141",
+        "text_1",
+        "text_2",
+        "text_3",
+        "text_4",
+        "text_5",
+        "text_6",
+        "text_7",
+        "text_9",
+        "text_10",
+        "text_11",
+        "text_12",
+        "text_15",
+        "text_16",
+        "text_17",
+        "text_18",
+        "text_19",
+        "text_20",
+        "text_22",
+        "text_23",
+        "text_24",
+        "text_25",
+        "text_27",
+        "text_28",
+        "text_31",
+        "text_34",
+        "text_35",
+        "text_37",
+        "text_38",
+        "text_39",
+        "text_40",
+        "text_41",
+        "text_43",
+        "text_44",
+        "text_45",
+        "text_46",
+        "text_47",
+        "text_48",
+        "text_49",
+        "text_50",
+        "text_54",
+        "text_55",
+        "text_56",
+        "text_57",
+        "text_58",
+        "text_59",
+        "text_60",
+        "text_61",
+        "text_62",
+        "text_63",
+        "text_64",
+        "text_69",
+        "text_71",
+        "text_72",
+        "text_73",
+        "text_74",
+        "text_75",
+        "text_78",
+        "text_79",
+        "text_80",
+        "text_82",
+        "text_83",
+        "text_84",
+        "text_85",
+        "text_87",
+        "text_88",
+        "text_89",
+        "text_92",
+        "text_93",
+        "text_94",
+        "text_95",
+        "text_96",
+        "text_97",
+        "text_99",
+        "text_100",
+        "text_103",
+        "text_104",
+        "text_105",
+        "text_107",
+        "text_108",
+        "text_109",
+        "text_110",
+        "text_111",
+        "text_112",
+        "text_113",
+        "text_114",
+        "text_115",
+        "text_117",
+        "text_119",
+        "text_120",
+        "text_121",
+        "text_124",
+        "text_125",
+        "text_128",
+        "text_129",
+        "text_131",
+        "text_132",
+        "text_134",
+        "text_135",
+        "text_136",
+        "text_137",
+        "text_138",
+        "text_139",
+        "text_140",
+        "text_141",
+        "text_142",
+        "text_143",
+        "text_144",
+        "text_145",
+        "text_146",
+        "text_147",
+        "text_148"
+      ]
+    },
+    {
+      "id": "controls_1",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        981,
+        94,
+        65,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.918,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_2",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        746,
+        111,
+        65,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.933,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_3",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        914,
+        117,
+        179,
+        139
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.647,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          964,
+          248,
+          78,
+          15
+        ]
+      ],
+      "children": [
+        "text_14"
+      ]
+    },
+    {
+      "id": "controls_4",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        747,
+        138,
+        66,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_5",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        365,
+        147,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_6",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        370,
+        173,
+        37,
+        38
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.679,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          358,
+          214,
+          61,
+          15
+        ]
+      ],
+      "children": [
+        "text_8"
+      ]
+    },
+    {
+      "id": "controls_7",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1142,
+        173,
+        72,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_8",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        217,
+        183,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_9",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        94,
+        200,
+        113,
+        119
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.649,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          119,
+          320,
+          62,
+          14
+        ]
+      ],
+      "children": [
+        "text_26"
+      ]
+    },
+    {
+      "id": "controls_10",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1142,
+        200,
+        72,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.94,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_11",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        231,
+        209,
+        20,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.687,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          210,
+          242,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_13"
+      ]
+    },
+    {
+      "id": "controls_12",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        622,
+        229,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.948,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_13",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        491,
+        239,
+        110,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.603,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          513,
+          335,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_32"
+      ]
+    },
+    {
+      "id": "controls_14",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        830,
+        244,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.907,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_15",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        750,
+        253,
+        55,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_16",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        621,
+        255,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_17",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1425,
+        260,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.931,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_18",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        29,
+        264,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.933,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_19",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        851,
+        265,
+        21,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.676,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          834,
+          299,
+          62,
+          14
+        ]
+      ],
+      "children": [
+        "text_21"
+      ]
+    },
+    {
+      "id": "controls_20",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        436,
+        270,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_21",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        749,
+        280,
+        56,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_22",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1407,
+        280,
+        99,
+        92
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.614,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1432,
+          375,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_42"
+      ]
+    },
+    {
+      "id": "controls_23",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        288,
+        281,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_24",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        621,
+        282,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_25",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1085,
+        297,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.918,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_26",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1358,
+        297,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.931,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_27",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        301,
+        54,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_28",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        300,
+        307,
+        22,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.676,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          280,
+          340,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_33"
+      ]
+    },
+    {
+      "id": "controls_29",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1164,
+        309,
+        53,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.943,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_30",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1105,
+        319,
+        20,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.684,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1085,
+          350,
+          61,
+          15
+        ]
+      ],
+      "children": [
+        "text_36"
+      ]
+    },
+    {
+      "id": "controls_31",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1358,
+        321,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_32",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        325,
+        55,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.943,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_33",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1162,
+        335,
+        54,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.931,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_34",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1725,
+        346,
+        91,
+        70
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.695,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1717,
+          328,
+          52,
+          15
+        ],
+        [
+          1782,
+          328,
+          35,
+          14
+        ],
+        [
+          1733,
+          418,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_29",
+        "text_30",
+        "text_51"
+      ]
+    },
+    {
+      "id": "controls_35",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        348,
+        55,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.943,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_36",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1629,
+        368,
+        52,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_37",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        97,
+        372,
+        114,
+        119
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.645,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          123,
+          492,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_65"
+      ]
+    },
+    {
+      "id": "controls_38",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        212,
+        375,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_39",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        973,
+        375,
+        55,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.942,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_40",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        621,
+        380,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_41",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1831,
+        385,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_42",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        491,
+        395,
+        99,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.614,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          513,
+          493,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_66"
+      ]
+    },
+    {
+      "id": "controls_43",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1648,
+        396,
+        20,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.666,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1628,
+          428,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_53"
+      ]
+    },
+    {
+      "id": "controls_44",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        222,
+        397,
+        20,
+        29
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.685,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          204,
+          427,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_52"
+      ]
+    },
+    {
+      "id": "controls_45",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        620,
+        405,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_46",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        759,
+        408,
+        62,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.931,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_47",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1420,
+        411,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_48",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1397,
+        430,
+        103,
+        95
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.633,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1424,
+          528,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_70"
+      ]
+    },
+    {
+      "id": "controls_49",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        434,
+        432,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.942,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_50",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        620,
+        432,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_51",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        760,
+        435,
+        62,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_52",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        975,
+        435,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.943,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_53",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1358,
+        444,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_54",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1819,
+        446,
+        54,
+        22
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_55",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1141,
+        451,
+        67,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.94,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_56",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        287,
+        453,
+        43,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_57",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        33,
+        456,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.945,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_58",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        908,
+        456,
+        178,
+        139
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.662,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          960,
+          569,
+          80,
+          15
+        ]
+      ],
+      "children": [
+        "text_77"
+      ]
+    },
+    {
+      "id": "controls_59",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1574,
+        457,
+        43,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_60",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1358,
+        468,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_61",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1141,
+        477,
+        68,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.941,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_62",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        300,
+        478,
+        20,
+        31
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.679,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          278,
+          511,
+          64,
+          14
+        ]
+      ],
+      "children": [
+        "text_67"
+      ]
+    },
+    {
+      "id": "controls_63",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1579,
+        480,
+        37,
+        38
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.673,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1569,
+          523,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_68"
+      ]
+    },
+    {
+      "id": "controls_64",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        830,
+        504,
+        64,
+        17
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_65",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        625,
+        527,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.932,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_66",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        753,
+        527,
+        53,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.936,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_67",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        851,
+        528,
+        21,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.671,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          813,
+          560,
+          86,
+          15
+        ]
+      ],
+      "children": [
+        "text_76"
+      ]
+    },
+    {
+      "id": "controls_68",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        212,
+        539,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_69",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        489,
+        542,
+        98,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.616,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          519,
+          638,
+          65,
+          15
+        ]
+      ],
+      "children": [
+        "text_90"
+      ]
+    },
+    {
+      "id": "controls_70",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1601,
+        550,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.944,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_71",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        624,
+        553,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_72",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        753,
+        554,
+        53,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_73",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        224,
+        564,
+        21,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.675,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          206,
+          596,
+          65,
+          15
+        ]
+      ],
+      "children": [
+        "text_81"
+      ]
+    },
+    {
+      "id": "controls_74",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1423,
+        567,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.935,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_75",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1597,
+        570,
+        68,
+        85
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.625,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1602,
+          640,
+          62,
+          15
+        ]
+      ],
+      "children": [
+        "text_91"
+      ]
+    },
+    {
+      "id": "controls_76",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1098,
+        574,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.917,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_77",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        436,
+        580,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.942,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_78",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        624,
+        580,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_79",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        101,
+        584,
+        113,
+        119
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.646,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          130,
+          704,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_102"
+      ]
+    },
+    {
+      "id": "controls_80",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1403,
+        586,
+        99,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.614,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1425,
+          681,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_98"
+      ]
+    },
+    {
+      "id": "controls_81",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1357,
+        588,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_82",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        594,
+        58,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_83",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1120,
+        594,
+        20,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.681,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1099,
+          625,
+          63,
+          15
+        ]
+      ],
+      "children": [
+        "text_86"
+      ]
+    },
+    {
+      "id": "controls_84",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1192,
+        600,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_85",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1357,
+        612,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.935,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_86",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        624,
+        58,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.937,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_87",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1176,
+        626,
+        53,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.948,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_88",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        285,
+        644,
+        43,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_89",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        648,
+        57,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_90",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        40,
+        658,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.911,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_91",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        302,
+        669,
+        20,
+        31
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.679,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          281,
+          702,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_101"
+      ]
+    },
+    {
+      "id": "controls_92",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        974,
+        673,
+        56,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_93",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        759,
+        678,
+        64,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_94",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        628,
+        679,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.933,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_95",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1607,
+        683,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.918,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_96",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        488,
+        691,
+        98,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.616,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          519,
+          790,
+          65,
+          15
+        ]
+      ],
+      "children": [
+        "text_118"
+      ]
+    },
+    {
+      "id": "controls_97",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1605,
+        704,
+        68,
+        70
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.624,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1607,
+          779,
+          65,
+          14
+        ]
+      ],
+      "children": [
+        "text_116"
+      ]
+    },
+    {
+      "id": "controls_98",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        627,
+        705,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.933,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_99",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        759,
+        705,
+        64,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.938,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_100",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        975,
+        716,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.945,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_101",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1425,
+        720,
+        63,
+        16
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.944,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_102",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        436,
+        724,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.945,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_103",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1355,
+        726,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_104",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1148,
+        728,
+        68,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_105",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        627,
+        732,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_106",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        903,
+        737,
+        179,
+        139
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.646,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          960,
+          856,
+          80,
+          15
+        ]
+      ],
+      "children": [
+        "text_130"
+      ]
+    },
+    {
+      "id": "controls_107",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1401,
+        737,
+        99,
+        91
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.615,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1424,
+          838,
+          64,
+          14
+        ]
+      ],
+      "children": [
+        "text_127"
+      ]
+    },
+    {
+      "id": "controls_108",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1722,
+        737,
+        99,
+        70
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.714,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1718,
+          715,
+          52,
+          15
+        ],
+        [
+          1731,
+          811,
+          64,
+          15
+        ]
+      ],
+      "children": [
+        "text_106",
+        "text_122"
+      ]
+    },
+    {
+      "id": "controls_109",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1355,
+        750,
+        42,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.93,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_110",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1148,
+        755,
+        68,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_111",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        97,
+        773,
+        35,
+        36
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.685,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          84,
+          822,
+          63,
+          15
+        ]
+      ],
+      "children": [
+        "text_123"
+      ]
+    },
+    {
+      "id": "controls_112",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1844,
+        780,
+        42,
+        17
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_113",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        821,
+        788,
+        64,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.889,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_114",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        222,
+        795,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_115",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        749,
+        801,
+        59,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_116",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        842,
+        808,
+        20,
+        29
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.682,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          815,
+          835,
+          73,
+          25
+        ]
+      ],
+      "children": [
+        "text_126"
+      ]
+    },
+    {
+      "id": "controls_117",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        222,
+        824,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_118",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        749,
+        828,
+        59,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.937,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_119",
+      "layer": "controls",
+      "type": "status",
+      "bbox": [
+        1142,
+        830,
+        65,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.888,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_120",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        222,
+        851,
+        42,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_121",
+      "layer": "controls",
+      "type": "equipment_candidate",
+      "bbox": [
+        1164,
+        853,
+        20,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.683,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [
+        [
+          1142,
+          885,
+          63,
+          15
+        ]
+      ],
+      "children": [
+        "text_133"
+      ]
+    },
+    {
+      "id": "controls_122",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1213,
+        853,
+        64,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.937,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_123",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        1213,
+        880,
+        66,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_124",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        979,
+        882,
+        54,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.949,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_125",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1424,
+        893,
+        108,
+        36
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.946,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_126",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1550,
+        893,
+        108,
+        35
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_127",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1670,
+        893,
+        108,
+        36
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.946,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_128",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1792,
+        893,
+        108,
+        35
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.941,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_129",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1303,
+        894,
+        108,
+        35
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_130",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        978,
+        908,
+        52,
+        20
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.917,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_131",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        979,
+        936,
+        53,
+        19
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.943,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_132",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1424,
+        936,
+        108,
+        37
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_133",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1670,
+        936,
+        108,
+        37
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_134",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1792,
+        936,
+        108,
+        37
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_135",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1304,
+        937,
+        108,
+        35
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.947,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_136",
+      "layer": "controls",
+      "type": "button",
+      "bbox": [
+        1550,
+        937,
+        108,
+        35
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.946,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_137",
+      "layer": "controls",
+      "type": "indicator",
+      "bbox": [
+        190,
+        940,
+        69,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.831,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_138",
+      "layer": "controls",
+      "type": "indicator",
+      "bbox": [
+        319,
+        940,
+        69,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.906,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_139",
+      "layer": "controls",
+      "type": "indicator",
+      "bbox": [
+        447,
+        940,
+        68,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.822,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_140",
+      "layer": "controls",
+      "type": "indicator",
+      "bbox": [
+        577,
+        940,
+        68,
+        30
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.835,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "controls_141",
+      "layer": "controls",
+      "type": "value_field",
+      "bbox": [
+        978,
+        961,
+        54,
+        18
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.95,
+      "confidence_source": "heuristic",
+      "text": null,
+      "label_bboxes": [],
+      "children": []
+    },
+    {
+      "id": "text_1",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        818,
+        116,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_2",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        820,
+        144,
+        19,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_3",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        413,
+        153,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_4",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        830,
+        172,
+        78,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_5",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1221,
+        178,
+        9,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_6",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        265,
+        189,
+        8,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_7",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1221,
+        207,
+        20,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_8",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        358,
+        214,
+        61,
+        15
+      ],
+      "parent_id": "controls_6",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.75
+      },
+      "children": []
+    },
+    {
+      "id": "text_9",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        832,
+        216,
+        79,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_10",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        577,
+        231,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_11",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1223,
+        231,
+        78,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_12",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        670,
+        236,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_13",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        210,
+        242,
+        62,
+        15
+      ],
+      "parent_id": "controls_11",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.75
+      },
+      "children": []
+    },
+    {
+      "id": "text_14",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        964,
+        248,
+        78,
+        15
+      ],
+      "parent_id": "controls_3",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.897
+      },
+      "children": []
+    },
+    {
+      "id": "text_15",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        812,
+        258,
+        8,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_16",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        669,
+        261,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_17",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1255,
+        270,
+        78,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_18",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        811,
+        286,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_19",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        336,
+        288,
+        9,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_20",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        669,
+        288,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_21",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        834,
+        299,
+        62,
+        14
+      ],
+      "parent_id": "controls_19",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.62
+      },
+      "children": []
+    },
+    {
+      "id": "text_22",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1320,
+        300,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_23",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        934,
+        303,
+        26,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_24",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1034,
+        307,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_25",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1222,
+        314,
+        9,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_26",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        119,
+        320,
+        62,
+        14
+      ],
+      "parent_id": "controls_9",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.837
+      },
+      "children": []
+    },
+    {
+      "id": "text_27",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1321,
+        324,
+        30,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_28",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        934,
+        328,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_29",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1717,
+        328,
+        52,
+        15
+      ],
+      "parent_id": "controls_34",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.599
+      },
+      "children": []
+    },
+    {
+      "id": "text_30",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1782,
+        328,
+        35,
+        14
+      ],
+      "parent_id": "controls_34",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.561
+      },
+      "children": []
+    },
+    {
+      "id": "text_31",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1034,
+        331,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_32",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        513,
+        335,
+        62,
+        15
+      ],
+      "parent_id": "controls_13",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.666
+      },
+      "children": []
+    },
+    {
+      "id": "text_33",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        280,
+        340,
+        64,
+        15
+      ],
+      "parent_id": "controls_28",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.723
+      },
+      "children": []
+    },
+    {
+      "id": "text_34",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1222,
+        342,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_35",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        931,
+        350,
+        29,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_36",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1085,
+        350,
+        61,
+        15
+      ],
+      "parent_id": "controls_30",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.824
+      },
+      "children": []
+    },
+    {
+      "id": "text_37",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1034,
+        354,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_38",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1840,
+        359,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_39",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1540,
+        371,
+        78,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_40",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1687,
+        372,
+        23,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_41",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        919,
+        375,
+        52,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_42",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1432,
+        375,
+        62,
+        15
+      ],
+      "parent_id": "controls_22",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.711
+      },
+      "children": []
+    },
+    {
+      "id": "text_43",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        576,
+        380,
+        25,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_44",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        260,
+        381,
+        8,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_45",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1034,
+        381,
+        8,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_46",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        669,
+        386,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_47",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1878,
+        392,
+        8,
+        6
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_48",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        576,
+        405,
+        24,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_49",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        668,
+        411,
+        6,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_50",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        827,
+        413,
+        9,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_51",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1733,
+        418,
+        62,
+        15
+      ],
+      "parent_id": "controls_34",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.747
+      },
+      "children": []
+    },
+    {
+      "id": "text_52",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        204,
+        427,
+        64,
+        15
+      ],
+      "parent_id": "controls_44",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.711
+      },
+      "children": []
+    },
+    {
+      "id": "text_53",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1628,
+        428,
+        62,
+        15
+      ],
+      "parent_id": "controls_43",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.761
+      },
+      "children": []
+    },
+    {
+      "id": "text_54",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        576,
+        433,
+        24,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_55",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        668,
+        438,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_56",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        829,
+        441,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_57",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1320,
+        447,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_58",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1879,
+        453,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_59",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1215,
+        456,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_60",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        335,
+        459,
+        9,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_61",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1622,
+        463,
+        9,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_62",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1321,
+        471,
+        30,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_63",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1811,
+        479,
+        78,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_64",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1216,
+        483,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_65",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        123,
+        492,
+        64,
+        15
+      ],
+      "parent_id": "controls_37",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.837
+      },
+      "children": []
+    },
+    {
+      "id": "text_66",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        513,
+        493,
+        64,
+        15
+      ],
+      "parent_id": "controls_42",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.595
+      },
+      "children": []
+    },
+    {
+      "id": "text_67",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        278,
+        511,
+        64,
+        14
+      ],
+      "parent_id": "controls_62",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.788
+      },
+      "children": []
+    },
+    {
+      "id": "text_68",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1569,
+        523,
+        64,
+        15
+      ],
+      "parent_id": "controls_63",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.63
+      },
+      "children": []
+    },
+    {
+      "id": "text_69",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        580,
+        528,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_70",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1424,
+        528,
+        64,
+        15
+      ],
+      "parent_id": "controls_48",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.707
+      },
+      "children": []
+    },
+    {
+      "id": "text_71",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        812,
+        533,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_72",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        673,
+        534,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_73",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        260,
+        545,
+        8,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_74",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        580,
+        554,
+        24,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_75",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        672,
+        559,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_76",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        813,
+        560,
+        86,
+        15
+      ],
+      "parent_id": "controls_67",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.645
+      },
+      "children": []
+    },
+    {
+      "id": "text_77",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        960,
+        569,
+        80,
+        15
+      ],
+      "parent_id": "controls_58",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "containment",
+        "confidence": 0.9
+      },
+      "children": []
+    },
+    {
+      "id": "text_78",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        580,
+        581,
+        24,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_79",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        672,
+        586,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_80",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1319,
+        591,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_81",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        206,
+        596,
+        65,
+        15
+      ],
+      "parent_id": "controls_73",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.68
+      },
+      "children": []
+    },
+    {
+      "id": "text_82",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        940,
+        597,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_83",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1038,
+        600,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_84",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1240,
+        605,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_85",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1320,
+        615,
+        30,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_86",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1099,
+        625,
+        63,
+        15
+      ],
+      "parent_id": "controls_83",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.824
+      },
+      "children": []
+    },
+    {
+      "id": "text_87",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        937,
+        627,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_88",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1038,
+        630,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_89",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1235,
+        632,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_90",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        519,
+        638,
+        65,
+        15
+      ],
+      "parent_id": "controls_69",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.612
+      },
+      "children": []
+    },
+    {
+      "id": "text_91",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1602,
+        640,
+        62,
+        15
+      ],
+      "parent_id": "controls_75",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "containment",
+        "confidence": 0.9
+      },
+      "children": []
+    },
+    {
+      "id": "text_92",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        333,
+        650,
+        9,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_93",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        935,
+        651,
+        29,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_94",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1037,
+        654,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_95",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        920,
+        673,
+        46,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_96",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1037,
+        678,
+        9,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_97",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        582,
+        681,
+        26,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_98",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1425,
+        681,
+        64,
+        15
+      ],
+      "parent_id": "controls_80",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.686
+      },
+      "children": []
+    },
+    {
+      "id": "text_99",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        830,
+        683,
+        8,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_100",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        675,
+        685,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_101",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        281,
+        702,
+        64,
+        15
+      ],
+      "parent_id": "controls_91",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.761
+      },
+      "children": []
+    },
+    {
+      "id": "text_102",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        130,
+        704,
+        64,
+        15
+      ],
+      "parent_id": "controls_79",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.813
+      },
+      "children": []
+    },
+    {
+      "id": "text_103",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        583,
+        707,
+        24,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_104",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        674,
+        711,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_105",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        830,
+        711,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_106",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1718,
+        715,
+        52,
+        15
+      ],
+      "parent_id": "controls_108",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.516
+      },
+      "children": []
+    },
+    {
+      "id": "text_107",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1782,
+        715,
+        36,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_108",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1317,
+        729,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_109",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        583,
+        733,
+        24,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_110",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1223,
+        733,
+        9,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_111",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1403,
+        733,
+        11,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_112",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        675,
+        738,
+        6,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_113",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1319,
+        753,
+        29,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_114",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1849,
+        755,
+        31,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_115",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1224,
+        761,
+        19,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_116",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1607,
+        779,
+        65,
+        14
+      ],
+      "parent_id": "controls_97",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.66
+      },
+      "children": []
+    },
+    {
+      "id": "text_117",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1891,
+        786,
+        8,
+        6
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_118",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        519,
+        790,
+        65,
+        15
+      ],
+      "parent_id": "controls_96",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.535
+      },
+      "children": []
+    },
+    {
+      "id": "text_119",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        175,
+        797,
+        36,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_120",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        270,
+        800,
+        8,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_121",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        815,
+        806,
+        8,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_122",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1731,
+        811,
+        64,
+        15
+      ],
+      "parent_id": "controls_108",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.665
+      },
+      "children": []
+    },
+    {
+      "id": "text_123",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        84,
+        822,
+        63,
+        15
+      ],
+      "parent_id": "controls_111",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.475
+      },
+      "children": []
+    },
+    {
+      "id": "text_124",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        175,
+        826,
+        36,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_125",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        270,
+        830,
+        9,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_126",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        815,
+        835,
+        73,
+        25
+      ],
+      "parent_id": "controls_116",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.882
+      },
+      "children": []
+    },
+    {
+      "id": "text_127",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1424,
+        838,
+        64,
+        14
+      ],
+      "parent_id": "controls_107",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.509
+      },
+      "children": []
+    },
+    {
+      "id": "text_128",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        175,
+        854,
+        36,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_129",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        269,
+        856,
+        9,
+        9
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_130",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        960,
+        856,
+        80,
+        15
+      ],
+      "parent_id": "controls_106",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "containment",
+        "confidence": 0.9
+      },
+      "children": []
+    },
+    {
+      "id": "text_131",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1283,
+        858,
+        9,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_132",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        943,
+        884,
+        25,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_133",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1142,
+        885,
+        63,
+        15
+      ],
+      "parent_id": "controls_121",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "aligned_label",
+        "confidence": 0.777
+      },
+      "children": []
+    },
+    {
+      "id": "text_134",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1286,
+        886,
+        19,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_135",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1038,
+        888,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_136",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        942,
+        911,
+        25,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_137",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1036,
+        914,
+        7,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_138",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        142,
+        929,
+        30,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_139",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        46,
+        937,
+        69,
+        26
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_140",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        938,
+        937,
+        30,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_141",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1038,
+        942,
+        6,
+        7
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_142",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        273,
+        948,
+        36,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_143",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        401,
+        948,
+        36,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_144",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        672,
+        948,
+        52,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_145",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        531,
+        949,
+        36,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_146",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        142,
+        952,
+        36,
+        14
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_147",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        928,
+        965,
+        46,
+        15
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    },
+    {
+      "id": "text_148",
+      "layer": "text",
+      "type": "text_region",
+      "bbox": [
+        1038,
+        966,
+        9,
+        8
+      ],
+      "parent_id": "grid_1",
+      "confidence": 0.6,
+      "confidence_source": "heuristic",
+      "text": null,
+      "recognition_status": "not_requested",
+      "detection_method": "aligned_glyphs",
+      "association": {
+        "method": "page",
+        "confidence": 1.0
+      },
+      "children": []
+    }
+  ],
+  "semantic": {
+    "status": "not_needed",
+    "mode": "auto",
+    "connection_processing": false,
+    "independent_text_regions": 63,
+    "reasons": []
+  }
+}
